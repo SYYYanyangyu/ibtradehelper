@@ -1,34 +1,40 @@
 {
-  "updatedAt": "2026-11-10T01:20:00.000Z",
+  "updatedAt": "2026-11-29T04:20:00+08:00",
   "source": "scheduled",
   "sections": [
     {
       "id": "macro",
-      "title": "宏观市场",
+      "title": "宏观与市场",
       "items": [
         {
-          "headline": "【收盘】道指+2.15%至52389.75、标普+2.35%至7549.94、纳指+2.74%至25253.14；油价大跌、美元走软，静待今晚CPI",
-          "summary": "美东11月9日（北京时间10日凌晨）收盘确认：道指52389.75（+1104.02，+2.15%），标普500报7549.94（+173.08，+2.35%，为4月8日以来最大单日涨幅量级），纳斯达克综合指数25253.14（+673.71，+2.74%）。CNBC/道琼斯市场数据口径。驱动：WTI 12月合约收86.85美元（-4.38%）、布伦特收92.57美元（-5.85%），油价回落缓解通胀预期；科技自上周中期选举后AI/数据中心监管抛售中修复。美债CNBC收盘附近：2年期约4.561%（+逾3bp）、10年期约4.876%（+逾1bp）、30年期约5.264%。美元指数约101.84（-0.37%）。亚太传导：台股9日收涨4.94%至41661.70（国安基金维稳+美股周五反弹）；北京时间10日开盘前后日经225高开约1.02%报59372、韩国综指高开约4.55%报5247（同花顺快讯）。下一验证：北京时间今晚21:30的10月CPI（多数分项因上年停摆缺同比，重在环比；道琼斯调查预期CPI环比约+0.3%、核心约+0.2%，属预期非结果）。",
-          "url": "https://www.cnbc.com/2026/11/08/stock-market-today-live-updates.html",
-          "tickers": ["SPY", "QQQ", "DIA", "USO", "TLT", "UUP"]
-        },
-        {
-          "headline": "纽联储10月SCE：通胀预期持平3.9%/3.3%/3.0%；一年失业上升概率45.3%为2020年4月以来最高",
-          "summary": "纽联储11月9日发布10月消费者预期调查（实地10/1–10/31）：一年、三年、五年中位通胀预期分别持平于3.9%、3.3%、3.0%。劳动市场预期分化——认为一年后失业率更高的平均概率升至45.3%（+1.4个百分点，2020年4月以来最高）；未来12个月失业概率13.9%；若失业后找到新工作的概率升至46.5%。拖欠最低还款概率升至13.8%。通胀粘性预期未松动叠加就业担忧上升，与官员「通胀仍是主要风险」口径相互印证。期权提醒：今晚CPI是离散时点，方向判断与隐含波动是两回事，本报不提供IV或交易建议。",
-          "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261109",
+          "headline": "UKMTO发布225-26预警：货轮在也门巴尔哈夫西南被武装人员登船后离船，船员安全",
+          "summary": "英国海事贸易行动中心（UKMTO）发布预警225-26，类型标注为HIJACK。事件时间为2026年11月28日06:30 UTC（北京时间28日14:30），位置在也门巴尔哈夫（Balhaf）西南约64海里，坐标12°55N 048°04E。船长报告，货轮遭武装的未经授权人员登船，且上述人员一度掌控船舶；当局已获知。随后发布的更新001写明：UKMTO获悉上述人员已离船，船员安全，船舶正驶往下一港口。UKMTO文本未公布船名、船旗或袭击者身份，也未把该事件写成霍尔木兹海峡遇袭。路透社11月28日报道转述了同一份预警及更新，并写明当时尚不清楚谁是此次事件的责任方；报道还提到，欧盟海军任务同日在该区域报告了一起海盗事件，但尚不能确定是否为同一件事。该位置位于亚丁湾、也门南部沿海附近，与霍尔木兹海峡不是同一水道，不能把此次登船自动写成霍尔木兹油运中断，也不能把它与此前已报的霍尔木兹相关事件或周四吉赞炼厂遇袭拼成同一件事。对油价和风险溢价的影响，仍要看官方决议、航运成本和是否出现新的官方海事预警，而不是把一次已结束、船员安全的登船事件直接外推成供应中断。下一验证是UKMTO或相关海军任务是否发布新的更新、船名与归属是否有官方确认，以及11月29日欧佩克+是否公布可引用的产量决议。",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261128-ukmto_warning_225_26.pdf",
           "tickers": []
         },
         {
-          "headline": "Goolsbee：服务业通胀与AI数据中心需求过热迹象；市场计价12月加息概率仍高（已推快讯，持续影响）",
-          "summary": "芝加哥联储主席Goolsbee美东11月9日Leadership Greater Chicago讲话（CNBC引述）：称通胀本应消退却在服务业等领域抬头，AI数据中心建设「看起来更像旧式需求过热」。劳动力市场接近充分就业，问题主要在通胀侧。CME FedWatch（CNBC引述周一）：12月加息约1/4个百分点概率约逾80%。已发快讯，本条为宏观持续影响、无新政策投票结论。下一验证：今晚CPI环比、周五PPI、12/8–9 FOMC（含SEP）。",
-          "url": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html",
+          "headline": "沙特官方确认11月28日拦截射向吉赞省沙基克的一枚弹道导弹；胡塞多点命中宣称未见对等官方确认",
+          "summary": "沙特通讯社英文电署期11月28日17:37当地时间（14:37 GMT，北京时间22:37）：也门合法政府支持联盟官方发言人图尔基·马利基少将表示，胡塞武装向沙基克（Al-Shuqaiq）发射的一枚弹道导弹已被拦截并摧毁，拦截碎片坠落，未造成平民受伤。马利基称，针对平民和民用目标的企图将遭到回应。通讯社中文电明确地点为吉赞省沙基克县。这是官方确认的拦截，不是对炼厂、机场或电站已被击中的确认，也不能写成已出现新的人员伤亡。也门萨巴社11月28日22:43（UTC+3，北京时间29日03:43）发布胡塞武装声明，称过去48小时在沙特境内实施五场行动，并宣称直接命中利雅得哈立德国王国际机场、阿卜哈与海米斯穆谢特雷达、吉赞炼厂并引发大火、东部省霍维耶天然气设施起火，以及沙基克与吉赞电站受损。上述内容是胡塞单方面宣称。其中吉赞炼厂周四（11月26日）遇袭并造成一名尼泊尔籍工作人员死亡、部分作业暂停，已由沙特能源部确认并在此前简报中覆盖，不能把那次已确认袭击重复写成今日新的命中。对机场、雷达、霍维耶气田及电站，截稿时未见沙特能源部、阿美或联盟就这些新宣称发布对等的“已被击中、起火或停运”官方评估；拉斯塔努拉仍未见能源部或阿美发布新的官方评估。亦不得把11月18日、19日、20日或25日等旧的拦截电讯写成今日战报。油市同时等待11月29日欧佩克+会议，不能把一次已宣布拦截成功、且无平民受伤的事件单独解释成供应已经中断。",
+          "url": "https://www.spa.gov.sa/en/N2738272",
           "tickers": []
         },
         {
-          "headline": "花旗将美股与全球科技从超配下调至中性，上调除英国外欧股；属策略配置观点",
-          "summary": "花旗策略团队（Beata Manthey等）把美股、全球科技及欧洲科技从超配下调至中性，并将除英国外欧洲股票上调至超配；称仍中期看好AI，但希望仓位更干净、情绪与盈利预测修订更扎实后再恢复超配。上调欧股理由包括科技敞口更低、更能受益油价回落。这是战术配置观点，不是单一公司新公告。周一收盘科技/半导大幅反弹显示「监管摧毁AI」叙事已部分纠偏，但策略降配可能构成再平衡压力。",
-          "url": "https://www.cnbc.com/2026/11/08/stock-market-today-live-updates.html",
-          "tickers": ["SPY", "XLK"]
+          "headline": "欧佩克+预定今日开会但截稿时仍无官方决议；美股现货周末休市，股指期货尚未重开",
+          "summary": "本稿截稿约北京时间11月29日04:20（美东11月28日15:20，仍为周六下午）。今日周日，美股现货、A股与港股均休市；上一轮官方收盘仍是周五（11月27日）感恩节次日提前至美东13:00的短时交易，相关指数、个股、美债和原油结算已由11月28日约09:20早报按收盘口径覆盖，不能把周五收盘写成新的定价事件，也不能把周末场外报价写成盘中或收盘行情。11月28日早报已写明：路透社援引消息人士称，欧佩克+原则上可能维持2027年第一季度产量目标不变，这不是已经公布的决议。截稿时，欧佩克官方新闻页仍未见署期11月29日的部长级会议决议稿。在官方文本发布前，不能把“原则上维持”写成已经决定。CME股指期货按常规Globex安排，通常在周日18:00 ET（北京11月30日07:00）重开，计入周一交易日，不是周六或周日的现货开盘；截稿时尚未重开。",
+          "url": "https://www.opec.org/press-releases.html",
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "id": "fed",
+      "title": "美联储",
+      "items": [
+        {
+          "headline": "美联储已进入例行静默期，覆盖12月8–9日议息会议",
+          "summary": "芝加哥联储与圣路易斯联储列出的FOMC例行静默期为2026年11月28日（周六）至12月10日（周四），覆盖12月8–9日议息会议（9日有记者会，并含经济预测摘要与点阵图）；当前目标区间仍为3.75%–4.00%。静默期限制公开讨论，不是利率决议本身。美联储理事会12月日程还列有监管副主席鲍曼于12月1日美东10:00（北京23:00）出席众议院金融服务委员会“审慎监管机构监督”听证会；这不是利率决议，也须与静默期规则一并理解。截稿时未见新的官方货币政策讲话。",
+          "url": "https://www.stlouisfed.org/about-us/resources/blackout-periods",
+          "tickers": []
         }
       ]
     },
@@ -37,22 +43,21 @@
       "title": "万亿/超大市值",
       "items": [
         {
-          "headline": "超大盘收盘分化：NVDA独跌4.27%，AMD+13.26%/AVGO+8.78%/META+5.12%/TSLA+5.54%回补",
-          "summary": "美东11月9日收盘（Bullstory/Yahoo核对）：NVDA 178.67美元（-4.27%），成交额居首约806亿美元；AMD 508.58（+13.26%）、AVGO 319.48（+8.78%）、MU 733.15（+6.25%）、META 641.37（+5.12%）、TSLA 378.05（+5.54%）、AMZN 266.93（+2.94%）、MSFT 545.18（+2.75%）、AAPL 350.69（+2.43%）、GOOGL 288.15（+1.18%）。结构清晰：黄仁勋调查被定价为公司特异冲击，其余「七巨头」与半导β自上周抛售中回补。含义：指数反弹并不等于NVDA治理/合规不确定性解除。观察今晚CPI后成长股再定价，以及11/17英伟达三季报指引与合规表述。",
-          "url": "https://www.cnbc.com/2026/11/08/stock-market-today-live-updates.html",
-          "tickers": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "TSLA", "NVDA", "AMD", "AVGO", "MU"]
-        },
-        {
-          "headline": "英伟达董事会独立调查仍无结论：官方称无已知泄密，周一股价单独承压；调查≠违法成立",
-          "summary": "英伟达董事会11月8日声明：因报道称CEO黄仁勋遭外国情报机构针对，启动独立董事委员会+外部律师的独立调查；称目前没有理由认为国家安全或公司机密已受损，黄仁勋配合调查并将继续履职。黄仁勋致员工信承认对妻子不忠。媒体将关系指向新加坡云厂商Megaspeed高管Alice Huang，并称美情报机构指其为中方资产；中国外交部称「所谓中国间谍叙事」缺乏依据（路透）。已确认的是「在查」，不是「已认定违法/泄密/离职」。CNBC称Megaspeed曾面临芯片是否转口中国的审查，公司称BIS等检查未发现违规。下一节点：调查正式更新、约11月18日国会闭门通报、11月17日三季报。",
-          "url": "https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html",
-          "tickers": ["NVDA"]
-        },
-        {
-          "headline": "Oppenheimer上调AMD至Outperform、目标价600美元（分析师观点）；收盘与NVDA明显分化",
-          "summary": "Oppenheimer的Rick Schafer将AMD由Perform上调至Outperform，目标价600美元（CNBC称较周五收盘约隐含34%上行空间）。该行看好数据中心：称三季度数据中心收入约翻倍至约85.5亿美元量级，并预计2027年数据中心收入增约135%、占总营收约85%。评级上调≠公司新指引。收盘AMD+13.26%、NVDA-4.27%，市场用「替代供应商」叙事交易治理冲击。下一验证：客户爬坡是否可量化、Helios机架方案与供应约束下指引能否兑现。",
-          "url": "https://www.cnbc.com/2026/11/08/stock-market-today-live-updates.html",
-          "tickers": ["AMD", "NVDA"]
+          "headline": "早报之后未见关注名单公司发布新的官方公告；周五现货定价不是今日新开盘",
+          "summary": "本报检索苹果、微软、英伟达、Alphabet、亚马逊、特斯拉、Meta、博通、礼来、伯克希尔、美光、沃尔玛、摩根大通、超威，以及存储、机器人、生物科技和半导体关注名单的公司新闻稿与主要监管源，截稿时未见足以单列的新官方财报、指引修正、FDA决定或重大并购交割公告。周五提前收盘的个股定价已由11月28日凌晨版和早报覆盖，周末没有新的美股现货开盘，不能把那些收盘涨跌写成今日行情。仍未落地的事项需要分开看：英伟达东南亚服务器停运仍是媒体报道、公司尚未官方确认；标普将其列入CreditWatch负面仍是最多约90天的观察，不是已经降级；12月1日众议院相关问询、以及媒体所称12月3日参议院银行委员会公开听证，后者仍以国会正式通知为准。",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101720856",
+          "tickers": [
+            "NVDA",
+            "AAPL",
+            "MSFT",
+            "GOOGL",
+            "AMZN",
+            "TSLA",
+            "META",
+            "AVGO",
+            "LLY",
+            "AMD"
+          ]
         }
       ]
     },
@@ -61,22 +66,30 @@
       "title": "存储",
       "items": [
         {
-          "headline": "存储股收盘反弹：MU+6.25%、SNDK+6.16%；STX/WDC盘中曾涨约两位数，AI存储情绪修复",
-          "summary": "美东11月9日：MU收733.15美元（+6.25%）、SNDK收886.51（+6.16%，Bullstory）。希捷与西部数据午后报道约+11%量级（247WallSt盘中快照），属硬盘/大容量存储对AI数据中心需求情绪修复，并非新的公司订单或指引。SanDisk 8拆1拆分约11月19–20日生效（媒体口径）。台积电此前淡化「应英伟达要求做3D DRAM」传闻，缓解对存储竞争格局担忧。估值争议仍在：媒体称MU远期市盈率约4倍、350亿美元回购授权约12月9日启动，但低倍数也可解读为周期见顶担忧。下一验证：CPI后风险偏好、12月前后回购执行与下一季指引。",
-          "url": "https://247wallst.com/investing/2026/11/09/micron-rises-6-as-bulls-tout-its-bargain-valuation-and-buyback-firepower-seagate-and-western-digital-jump-11/",
-          "tickers": ["MU", "SNDK", "WDC", "STX", "SKHY", "SSNLF"]
+          "headline": "存储关注组截稿时未见新的公司官方业绩或指引公告",
+          "summary": "美光、闪迪、西部数据、希捷及韩国存储相关公司在11月28日约09:20早报之后、本报截稿前，未见足以单列的新官方财报、指引修正或重大订单公告。周五跟随芯片反弹的收盘涨幅已由早报覆盖，不能写成新的合同价或出货证据，也不能把周末没有现货开盘的时段写成今日行情。美光下一次公司验证节点仍是12月17日财报（以公司公告为准）。",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-69",
+          "tickers": [
+            "MU",
+            "SNDK",
+            "WDC",
+            "STX"
+          ]
         }
       ]
     },
     {
       "id": "robotics",
-      "title": "机器人/自动驾驶",
+      "title": "机器人与自动驾驶",
       "items": [
         {
-          "headline": "特斯拉Robotaxi落地圣安东尼奥：约274平方英里为迄今最大启动区，股价收涨5.54%",
-          "summary": "特斯拉官方Robotaxi账号宣布，圣安东尼奥自美东/中部时间11月9日清晨约5:00起提供无监督Robotaxi服务，服务区约274平方英里，为启动时最大单城范围（略大于奥斯汀约272）。此前11月2日已落地沃思堡；圣安东尼奥在Q3电话会「下一市场」名单中。现有八城无监督服务覆盖约420万人口量级（媒体估算）。TSLA收378.05美元（+5.54%）。扩城提升商业化叙事，但实际可派单区域常小于广告范围，且收入规模仍待财报验证。下一观察：达拉斯Cybercab投放、拉斯维加斯/凤凰城/杰克逊维尔名单进度，以及监管与事故数据。",
-          "url": "https://www.notateslaapp.com/news/4969/tesla-launches-largest-robotaxi-zone-yet-in-san-antonio",
-          "tickers": ["TSLA"]
+          "headline": "特斯拉收购EMAG仍是已申报待审，截稿时未见新的监管决定或公司修正",
+          "summary": "特斯拉对德国EMAG集团资产收购仍是11月23日向德国卡特尔局申报、此后已见公开报道的集中审查，公司未见官方新闻稿或对价，申报不等于交割。欧盟将特斯拉辅助驾驶技术委员会（TCMV）审议推迟至12月15日，已由此前简报覆盖，延期本身不等于通过或否决。截稿时未见迪尔、Symbotic、Aurora、Rockwell、Cognex、Teradyne或直觉外科发布足以单列的新官方公告。",
+          "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-tesla-uebernimmt-maschinenbauer-emag-spezialmaschinen-fuer-humanoide-roboter-100.html",
+          "tickers": [
+            "TSLA",
+            "DE"
+          ]
         }
       ]
     },
@@ -85,58 +98,58 @@
       "title": "生物科技",
       "items": [
         {
-          "headline": "礼来口服Foundayo III期ATTAIN-OSA达主要终点，拟2026年底前提交FDA OSA适应症",
-          "summary": "礼来11月9日IR（AHA同步、《JAMA》发表）：ATTAIN-OSA达主要终点。未用PAP组：基线AHI约50.7次/小时，52周减21.1次（-43.8%），约31.5%达缓解或轻度；用PAP组基线约57.6，减18.3次（-27.5%）。缺氧负担分别约-55.9%/-45.8%；体重约-11.5%/-11.2%。安全性与既往GLP-1一致，胃肠道不良事件为主。公司拟2026年底前向FDA提交中重度OSA（Foundayo已获批减重）。对LLY强化口服GLP-1在心血管-代谢并发症叙事；获批前不能计入收入。已发快讯。",
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-foundayo-orforglipron-significantly-reduced-obstructive",
-          "tickers": ["LLY"]
-        },
-        {
-          "headline": "FDA要求全部GLP-1标签增加罕见眼病NAION潜在风险警示",
-          "summary": "FDA 11月9日要求所有GLP-1受体激动剂（含Mounjaro/Zepbound/Foundayo及Ozempic/Wegovy等）在Warnings and Precautions增加NAION潜在风险。汇总126项随机试验：GLP-1组约6.4例/10万人年，对照约3.8例；FDA表述为「潜在增加」而非已证实因果。绝对风险仍低，标签更新而非撤市。已发快讯。",
-          "url": "https://www.fda.gov/drugs/drug-safety-communications/fda-requires-safety-labeling-changes-glucagon-peptide-1-receptor-agonists-glp-1-ras-due-potential",
-          "tickers": ["LLY", "NVO"]
-        },
-        {
-          "headline": "Ionis下调TRYNGOLZA 2026销售指引至约5000万美元，股价收跌21.36%",
-          "summary": "Ionis 11月9日：因sHTG新范式爬坡慢于预期，TRYNGOLZA全年产品销售指引由1.00–1.10亿美元下调至约5000万美元；Q3美国净销售900万美元，前九个月4100万美元。DAWNZERA指引1.10–1.20亿维持；总收入8.75–9.00亿及经营亏损、现金指引维持。现金约19亿美元。IONS收31.00美元（-21.36%，Bullstory）。属近季放量低于预期，长期峰值仍是公司表述。已发快讯。",
-          "url": "https://ir.ionis.com/news-releases/news-release-details/ionis-reports-third-quarter-2026-financial-results-and",
-          "tickers": ["IONS"]
-        },
-        {
-          "headline": "argenx收购Unnatural Products：首付5.5亿美元现金，总对价最高约11.5亿美元",
-          "summary": "argenx 11月9日达成收购UNP最终协议，补强大环肽发现并拓展口服/长效免疫药可能。首付5.5亿美元现金，另有至多约5.95亿美元研发与监管里程碑；预计年底前交割（常规条件）。平台收购≠管线立刻获批。已发快讯。",
-          "url": "https://www.globenewswire.com/news-release/2026/11/09/3398049/0/en/argenx-to-acquire-unnatural-products-inc-adding-peptide-discovery-engine-to-broaden-immunology-capabilities.html",
-          "tickers": ["ARGX"]
-        },
-        {
-          "headline": "Alnylam HELIOS-B五年数据：持续AMVUTTRA优于延期启动（已上市药长期强化）",
-          "summary": "Alnylam于AHA公布HELIOS-B五年数据：持续使用AMVUTTRA（vutrisiran）相对约三年后才启动，全因死亡或反复心血管事件风险在单药人群降约48%（HR约0.515）、总体人群约41%。60个月无新安全性信号。对照是延期启动而非五年全程安慰剂。已获批ATTR-CM疗法的长期获益强化，不是新适应症获批。",
-          "url": "https://www.businesswire.com/news/home/20261109441010/en/Alnylam-Announces-Five-Year-HELIOS-B-Data-Demonstrating-Sustained-Benefit-of-AMVUTTRA-vutrisiran-in-ATTR-CM",
-          "tickers": ["ALNY"]
+          "headline": "关注组未见新的公司官方新闻稿或FDA决定；Vertex的PDUFA延期没有新的审评结果",
+          "summary": "本报检索礼来、艾伯维、安进、吉利德、Vertex、再生元、莫德纳、BioNTech、阿尔尼拉姆、Natera、Ionis、渤健和argenx等公司新闻稿与主要监管源，截稿时未见足以单列的新批准、完整回复函、失败宣告或大型三期顶线结果。Vertex将povetacicept用于IgA肾病的生物制品许可申请目标行动日期延至不晚于2027年2月28日，已由11月26日早报和此后简报覆盖：这是重大修正后的审评延期，不是完整回复函，也不等于获批或被拒。吉利德anito-cel的PDUFA目标日期仍为12月23日，批准不是默认情形。",
+          "url": "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-extension-pdufa-target-action-date-three-months",
+          "tickers": [
+            "VRTX",
+            "GILD",
+            "LLY"
+          ]
         }
       ]
     },
     {
       "id": "semiconductor",
-      "title": "半导体与制造",
+      "title": "半导体与制造/相关科技",
       "items": [
         {
-          "headline": "台股大涨4.94%、台积电收涨4.68%；美股半导反弹、AMD/AVGO领涨NVDA拖累",
-          "summary": "台湾加权指数11月9日收涨1960.06点或4.94%至41661.70（Focus Taiwan/CNA），称史上第二大单日涨点；台积电台股收涨4.68%报2235新台币，贡献指数约800点。主因国安基金授权维稳、收紧融券及美股周五科技反弹，并非台积电发布新指引。美股收盘AMD+13.26%、AVGO+8.78%、INTC+5.49%、NVDA-4.27%；SOXX周一被报道涨逾7%–8%量级。半导β修复与NVDA特异风险并存。下一验证：今晚CPI、11/17英伟达财报、本周CoreWeave/Cisco/AMAT业绩对资本开支链条再定价。",
-          "url": "https://focustaiwan.tw/business/202611090017",
-          "tickers": ["TSM", "AMD", "AVGO", "NVDA", "INTC", "SOX"]
+          "headline": "半导体关注组在早报之后未见新的官方财报或指引；Marvell将于12月1日公布业绩",
+          "summary": "台积电、博通、甲骨文、Palantir、英特尔、高通、Marvell、ASML、CrowdStrike和超威等关注对象，在11月28日早报之后、本报截稿前未见足以单列的新官方财报、指引修正或重大订单公告。周五芯片股随短时交易反弹的收盘表现已由早报覆盖，不能写成新的需求或资本开支证据。下一验证节点包括12月1日Marvell 2027财年第三季度业绩、12月14日甲骨文财报，以及12月1日前后与英伟达相关的国会问询。",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "tickers": [
+            "TSM",
+            "AVGO",
+            "ORCL",
+            "PLTR",
+            "INTC",
+            "QCOM",
+            "MRVL",
+            "ASML",
+            "CRWD",
+            "AMD",
+            "NVDA"
+          ]
         }
       ]
     },
     {
       "id": "calendar",
-      "title": "后续日程",
+      "title": "后续交易时段及未来一周关键日程",
       "items": [
         {
-          "headline": "今日与本周关键节点（北京时间）：CPI、Fed讲话、CoreWeave/Cisco/AMAT、PPI、罗素初榜",
-          "summary": "①今晚21:30（美东08:30）：BLS公布10月CPI；因2025年停摆缺上年同期，多数分项不公布同比，市场重在环比（道琼斯调查预期CPI环比约+0.3%、核心约+0.2%，属预期非结果）。②同日约17:00：美联储理事Waller伦敦讲话（此前口径）；Bowman展望预定美东15:30/18:30量级。③今晚约06:00次日清晨：CoreWeave电话会（美东10日17:00盘后）；11日退伍军人节美股开市、债市休市。④REGN Roundtable预定美东11/10 08:30（北京21:30，与CPI重叠时段）。⑤11月13日清晨：Cisco与Applied Materials业绩电话会（美东12日盘后）。⑥11月13日21:30：10月PPI。⑦罗素美国指数初榜：美东11月13日收盘后。⑧英伟达三季报约11月17日；国会关注黄仁勋约11月18日闭门汇报。期权：CPI与NVDA财报是离散时点，事件波动与方向下注是不同维度。",
-          "url": "https://www.bls.gov/schedule/2026/11_sched_list.htm",
-          "tickers": ["NVDA", "LLY", "IONS", "REGN"]
+          "headline": "今日看欧佩克+是否公布官方决议；股指期货通常于北京时间11月30日07:00重开",
+          "summary": "11月29日：欧佩克+举行会议，讨论2027年产量政策；截稿时未见官方决议。胡塞新宣称与沙基克拦截的后续官方评估，以及UKMTO 225-26是否还有更新，也在观察范围内。11月30日07:00（周日18:00 ET）：CME股指期货按常规安排重开，计入周一交易日，不是周日现货开盘；周一（11月30日）为常规完整交易日。12月1日：众议院就英伟达相关事项举行有记录问询；Marvell公布2027财年第三季度业绩；ISM制造业PMI；美联储理事会日程还列有鲍曼出席众议院金融服务委员会听证会（美东10:00），这不是利率决议。12月3日：媒体称黄仁勋将出席参议院银行委员会公开听证，以国会正式通知为准。12月4日：美国11月非农就业。12月8–9日：FOMC（含经济预测摘要与点阵图），当前目标区间3.75%–4.00%；9日有记者会；静默期至12月10日。12月14日、12月17日：甲骨文、美光财报（以公司公告为准）。12月15日：欧盟TCMV推迟后的特斯拉辅助驾驶审议日期；延期本身不等于结果。12月23日：BEA公布三季度GDP第三次估计及11月个人收入与支出（含PCE）；吉利德anito-cel的PDUFA目标日期同为12月23日，批准不是默认情形。原Vertex PDUFA目标日期已改至不晚于2027年2月28日。",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "tickers": [
+            "NVDA",
+            "MRVL",
+            "ORCL",
+            "MU",
+            "TSLA",
+            "GILD",
+            "VRTX"
+          ]
         }
       ]
     }
